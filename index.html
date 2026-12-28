@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Anh Nguyen – Economics, Carnegie Mellon Tepper</title>
+  <meta name="description" content="Anh Nguyen is an Associate Professor of Economics at the Tepper School of Business, Carnegie Mellon University, working on industrial organization, information economics, and health economics.">
+  <meta name="author" content="Anh Nguyen">
+  <link rel="canonical" href="https://anhng91.github.io/">
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="Anh Nguyen – Economics, Carnegie Mellon Tepper">
+  <meta property="og:description" content="Associate Professor of Economics, Tepper School of Business, Carnegie Mellon University. Industrial organization, information economics, health economics.">
+  <meta property="og:url" content="https://anhng91.github.io/">
+  <meta property="og:image" content="https://anhng91.github.io/images/Anh-Nguyen-circle.png">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"Person","name":"Anh Nguyen","jobTitle":"Associate Professor of Economics","affiliation":{"@type":"CollegeOrUniversity","name":"Tepper School of Business, Carnegie Mellon University"},"url":"https://anhng91.github.io/","image":"https://anhng91.github.io/images/Anh-Nguyen-circle.png","knowsAbout":["Industrial Organization","Information Economics","Health Economics"]}
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --navy: #0a1f44;
+      --ink: #1a1a2e;
+      --accent: #c0392b;
+      --gold: #b8860b;
+      --muted: #6b7280;
+      --light: #f7f5f0;
+      --border: #e2ddd6;
+      --white: #ffffff;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'DM Sans', sans-serif;
+      font-size: 15px;
+      line-height: 1.7;
+      color: var(--ink);
+      background: var(--light);
+    }
+
+    /* ── Top rule ── */
+    .top-rule {
+      height: 4px;
+      background: linear-gradient(90deg, var(--navy) 0%, var(--accent) 60%, var(--gold) 100%);
+    }
+
+    /* ── Header / Hero ── */
+    header {
+      background: var(--white);
+      border-bottom: 1px solid var(--border);
+      padding: 48px 0 40px;
+    }
+
+    .header-inner {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 0 32px;
+      display: flex;
+      align-items: center;
+      gap: 48px;
+    }
+
+    .photo-wrap {
+      flex-shrink: 0;
+    }
+
+    .photo-wrap img {
+      width: 160px;
+      height: 160px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 3px solid var(--border);
+      display: block;
+    }
+
+    .header-info {
+      flex: 1;
+    }
+
+    .institution-logo {
+      height: 36px;
+      width: auto;
+      margin-bottom: 14px;
+      display: block;
+    }
+
+    h1 {
+      font-family: 'EB Garamond', serif;
+      font-size: 2rem;
+      font-weight: 500;
+      color: var(--navy);
+      letter-spacing: -0.01em;
+      margin-bottom: 4px;
+    }
+
+    .title-line {
+      font-size: 13.5px;
+      font-weight: 400;
+      color: var(--muted);
+      margin-bottom: 2px;
+    }
+
+    .email-line {
+      font-size: 13.5px;
+      margin-bottom: 14px;
+    }
+
+    .email-line a {
+      color: var(--navy);
+      text-decoration: none;
+      border-bottom: 1px solid var(--border);
+      transition: color 0.2s, border-color 0.2s;
+    }
+    .email-line a:hover { color: var(--accent); border-color: var(--accent); }
+
+    .header-links {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 14px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 6px 16px;
+      font-family: 'DM Sans', sans-serif;
+      font-size: 12.5px;
+      font-weight: 500;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      border: 1.5px solid var(--navy);
+      color: var(--navy);
+      text-decoration: none;
+      border-radius: 2px;
+      transition: background 0.2s, color 0.2s;
+    }
+    .btn:hover { background: var(--navy); color: var(--white); }
+
+    .interests {
+      font-size: 13.5px;
+      color: var(--muted);
+    }
+    .interests strong {
+      color: var(--ink);
+      font-weight: 500;
+    }
+
+    /* ── Main content ── */
+    main {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 48px 32px 80px;
+    }
+
+    section { margin-bottom: 52px; }
+
+    .section-label {
+      font-family: 'DM Sans', sans-serif;
+      font-size: 10.5px;
+      font-weight: 500;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 6px;
+    }
+
+    h2 {
+      font-family: 'EB Garamond', serif;
+      font-size: 1.45rem;
+      font-weight: 500;
+      color: var(--navy);
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 10px;
+      margin-bottom: 24px;
+    }
+
+    /* ── Paper list ── */
+    .paper-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0;
+    }
+
+    .paper-item {
+      padding: 20px 0;
+      border-bottom: 1px solid var(--border);
+    }
+    .paper-item:first-child { padding-top: 0; }
+    .paper-item:last-child { border-bottom: none; }
+
+    .paper-title {
+      font-family: 'EB Garamond', serif;
+      font-size: 1.05rem;
+      font-weight: 500;
+      line-height: 1.45;
+      margin-bottom: 5px;
+    }
+
+    a.papertitle {
+      color: var(--navy);
+      text-decoration: none;
+      border-bottom: 1px solid transparent;
+      transition: color 0.2s, border-color 0.2s;
+    }
+    a.papertitle:hover { color: var(--accent); border-bottom-color: var(--accent); }
+
+    .paper-meta {
+      font-size: 13px;
+      color: var(--muted);
+      line-height: 1.6;
+    }
+
+    a.coauthor {
+      color: #2d6a4f;
+      text-decoration: none;
+      border-bottom: 1px solid transparent;
+      transition: color 0.2s;
+    }
+    a.coauthor:hover { color: var(--accent); }
+
+    a.journal {
+      color: #7c4a00;
+      font-style: italic;
+      text-decoration: none;
+    }
+    a.journal:hover { color: var(--accent); }
+
+    .supplemental-link {
+      font-size: 12.5px;
+      margin-top: 4px;
+    }
+    .supplemental-link a {
+      color: var(--muted);
+      text-decoration: none;
+      border-bottom: 1px dashed var(--border);
+      transition: color 0.2s;
+    }
+    .supplemental-link a:hover { color: var(--navy); }
+
+    /* ── Footer ── */
+    footer {
+      text-align: center;
+      padding: 24px 32px;
+      font-size: 12px;
+      color: var(--muted);
+      border-top: 1px solid var(--border);
+      background: var(--white);
+    }
+
+    /* ── Responsive ── */
+    @media (max-width: 640px) {
+      .header-inner {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 24px;
+      }
+      .photo-wrap img { width: 120px; height: 120px; }
+      h1 { font-size: 1.6rem; }
+      main { padding: 32px 20px 60px; }
+    }
+  </style>
+</head>
+<body>
+
+<div class="top-rule"></div>
+
+<header>
+  <div class="header-inner">
+    <div class="photo-wrap">
+      <img src="images/Anh-Nguyen-circle.png" alt="Anh Nguyen">
+    </div>
+    <div class="header-info">
+      <img src="images/Tepper_logo.jpg" alt="Tepper School of Business, CMU" class="institution-logo">
+      <h1>Anh Nguyen</h1>
+      <p class="title-line">Associate Professor of Economics (without tenure)</p>
+      <p class="title-line">Tepper School of Business, Carnegie Mellon University</p>
+      <p class="email-line" style="margin-top:8px;">
+        <a href="mailto:anhnguyen@cmu.edu">anhnguyen@cmu.edu</a>
+      </p>
+      <div class="header-links">
+        <a class="btn" href="CV_AnhNguyen.pdf">Curriculum Vitae</a>
+      </div>
+      <p class="interests">
+        <strong>Research Interests:</strong> Industrial Organization &middot; Information Economics &middot; Health Economics
+      </p>
+    </div>
+  </div>
+</header>
+
+<main>
+  <!-- Publications -->
+  <section>
+    <h2>Publications</h2>
+    <ul class="paper-list">
+      <li class="paper-item">
+        <p class="paper-title">
+          <a class="papertitle" href="papers/OCS_Info_Design.pdf">
+            "Information Design in Common Value Auction with Moral Hazard: Application to OCS Leasing Auctions"
+          </a>
+        </p>
+        <div class="supplemental-link">
+          <a href="papers/OCS-online-appendix.pdf">Supplemental Appendix</a>
+        </div>
+        <p class="paper-meta"><a class="journal" href="https://doi.org/10.3982/ECTA21839">Econometrica</a>, 2026</p>
+      </li>
+
+      <li class="paper-item">
+        <p class="paper-title">
+          <a class="papertitle" href="https://arxiv.org/abs/2606.08419">
+            "The Winner's Bliss in Common-Value Auctions under Horizontal Differentiation"
+          </a>
+        </p>
+        <p class="paper-meta">
+          with <a class="coauthor" href="https://sites.socsci.uci.edu/~jiaweic/">Jiawei Chen</a> and <a class="coauthor" href="http://www.its.caltech.edu/~mshum/">Matthew Shum</a>
+          &nbsp;&middot;&nbsp;
+          <a class="journal" href="https://www.sciencedirect.com/science/article/pii/S0165176526004489?dgcid=coauthor">Economics Letters</a>, 2026
+        </p>
+      </li>
+
+      <li class="paper-item">
+        <p class="paper-title">
+          <a class="papertitle" href="papers/Household-Bundling.pdf">
+            "Household Bundling of Health Insurance"
+          </a>
+        </p>
+        <p class="paper-meta"><a class="journal">Review of Economics and Statistics</a>, Forthcoming</p>
+      </li>
+
+      <li class="paper-item">
+        <p class="paper-title">
+          <a class="papertitle" href="papers/Multi-Gd-AS.pdf">
+            "Markets with Within-Seller Adverse Selection"
+          </a>
+        </p>
+        <p class="paper-meta">
+          with <a class="coauthor" href="https://sites.google.com/view/teckyongtan/">Teck Yong Tan</a>
+          &nbsp;&middot;&nbsp;
+          <a class="journal" href="https://www.aeaweb.org/articles?id=10.1257/mic.20210112">American Economic Journal: Microeconomics</a>, 2023
+        </p>
+      </li>
+
+       <li class="paper-item">
+        <p class="paper-title">
+          <a class="papertitle" href="https://sites.google.com/view/teckyongtan/">
+            "Bayesian Persuasion with Costly Messages"
+          </a>
+        </p>
+        <p class="paper-meta">
+          with <a class="coauthor" href="https://sites.google.com/view/teckyongtan/">Teck Yong Tan</a>
+          &nbsp;&middot;&nbsp;
+          <a class="journal" href="https://www.sciencedirect.com/science/article/abs/pii/S0022053121000296?via%3Dihub">Journal of Economic Theory</a>, 2021
+        </p>
+      </li>
+
+      <li class="paper-item">
+        <p class="paper-title">
+          <a class="papertitle" href="https://sites.google.com/view/teckyongtan/">
+            "Information Control in the Hold-up Problem"
+          </a>
+        </p>
+        <p class="paper-meta">
+          with <a class="coauthor" href="https://sites.google.com/view/teckyongtan/">Teck Yong Tan</a>
+          &nbsp;&middot;&nbsp;
+          <a class="journal" href="https://onlinelibrary.wiley.com/doi/10.1111/1756-2171.12295">RAND Journal of Economics</a>, 2019
+        </p>
+      </li>
+    </ul>
+  </section>
+
+  <!-- Work in Progress -->
+  <section>
+    <h2>Working Papers and Work in Progress</h2>
+    <ul class="paper-list">
+      <li class="paper-item">
+        <p class="paper-title">
+          <span class="papertitle">"Procurement Design and Supplier Dynamics: Evidence from S&atilde;o Paulo Pharmaceutical Procurement"</span>
+        </p>
+        <p class="paper-meta">
+          with <a class="coauthor">Bruno Motta Amat</a> and <a class="coauthor" href="https://karamkang.github.io/">Karam Kang</a>
+        </p>
+      </li>
+
+      <li class="paper-item">
+        <p class="paper-title">
+          <a class="papertitle" href="https://drive.google.com/file/d/10yTrLSyFB67L2m_hv3H5T2_h8VKuRGD4/view">
+            "Profiling and Endogenous Valuation"
+          </a>
+        </p>
+        <p class="paper-meta">
+          with <a class="coauthor" href="https://sites.google.com/view/teckyongtan/">Teck Yong Tan</a>
+        </p>
+      </li>
+
+
+      <li class="paper-item">
+        <p class="paper-title">
+          <span class="papertitle">"An Empirical Model of Long-term Executive Contracts"</span>
+        </p>
+        <p class="paper-meta">
+          with <a class="coauthor" href="https://www.comlabgames.com/ramiller/">Robert Miller</a>
+        </p>
+      </li>
+
+
+      <li class="paper-item">
+        <p class="paper-title">
+          <span class="papertitle">"From Fragmented Demand to Centralized Procurement: Evidence from China’s Drug Market"</span>
+        </p>
+        <p class="paper-meta">
+          with <a class="coauthor" href="https://www.shengmao-cao.com/">Shengmao Cao</a>, <a class="coauthor" href="https://karamkang.github.io/">Karam Kang</a>, and <a class="coauthor" href="https://www.chuan-yu.org/">Chuan Yu</a>
+        </p>
+      </li>
+
+      <li class="paper-item">
+        <p class="paper-title">
+          <span class="papertitle">"Resale Markets and Information Design: Structural Evidence from Wholesale Auto Auctions"</span>
+        </p>
+        <p class="paper-meta">
+          with <a class="coauthor" href="https://www.andrew.cmu.edu/user/derdenge/">Tim Derdenger</a>
+        </p>
+      </li>
+
+      <li class="paper-item">
+        <p class="paper-title">
+          <span class="papertitle">"Winner's Bliss, Loser's Curse"</span>
+        </p>
+        <p class="paper-meta">
+          with <a class="coauthor" href="https://sites.google.com/site/chrisolivola/">Christopher Olivola</a>, <a class="coauthor" href="http://www.its.caltech.edu/~mshum/">Matthew Shum</a>, and J. Zeidel
+        </p>
+      </li>
+
+      <li class="paper-item">
+        <p class="paper-title">
+          <span class="papertitle">"Bundling in Competitive Markets with Adverse Selection"</span>
+        </p>
+      </li>
+
+    </ul>
+  </section>
+
+  <!-- Other Publication -->
+  <section>
+    <h2>Other Publication</h2>
+    <ul class="paper-list">
+
+      <li class="paper-item">
+        <p class="paper-title">
+          <span class="papertitle">"Leadership Development in Vietnam"</span>
+        </p>
+        <p class="paper-meta">
+          with <a class="coauthor" href="https://scholar.google.com/citations?user=Yr4_TuoAAAAJ&hl=en">Loi Nguyen</a> and <a class="coauthor">Lam Dao</a>
+          &nbsp;&middot;&nbsp;
+          <a class="journal">Leadership Development in Emerging Market Economies</a>, pp.&nbsp;69–186, January 2017
+        </p>
+      </li>
+
+    </ul>
+  </section>
+
+</main>
+
+<footer>
+  &copy; Anh Nguyen &nbsp;&middot;&nbsp; Tepper School of Business, Carnegie Mellon University
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://anhng91.github.io/sitemap.xml
